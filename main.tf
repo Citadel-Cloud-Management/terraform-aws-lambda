@@ -312,8 +312,8 @@ resource "aws_lambda_alias" "this" {
 resource "aws_lambda_provisioned_concurrency_config" "this" {
   count = var.provisioned_concurrency > 0 ? 1 : 0
 
-  function_name                  = aws_lambda_function.this.function_name
-  qualifier                      = var.alias_name != null ? aws_lambda_alias.this[0].name : aws_lambda_function.this.version
+  function_name                     = aws_lambda_function.this.function_name
+  qualifier                         = var.alias_name != null ? aws_lambda_alias.this[0].name : aws_lambda_function.this.version
   provisioned_concurrent_executions = var.provisioned_concurrency
 }
 
