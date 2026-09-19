@@ -130,7 +130,7 @@ module "lambda_snapstart" {
   ]
 
   # Security
-  kms_key_arn           = aws_kms_key.lambda.arn
+  kms_key_arn            = aws_kms_key.lambda.arn
   dead_letter_target_arn = aws_sns_topic.on_failure.arn
 
   # Observability

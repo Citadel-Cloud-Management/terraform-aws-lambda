@@ -92,9 +92,9 @@ module "lambda" {
   layers = [aws_lambda_layer_version.dependencies.arn]
 
   environment_variables = {
-    ENVIRONMENT    = "staging"
-    LOG_LEVEL      = "DEBUG"
-    SQS_QUEUE_URL  = aws_sqs_queue.source.url
+    ENVIRONMENT   = "staging"
+    LOG_LEVEL     = "DEBUG"
+    SQS_QUEUE_URL = aws_sqs_queue.source.url
   }
 
   vpc_config = {
