@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" width="900" height="410" role="img" aria-label="terraform-aws-lambda architecture">
+<title>terraform-aws-lambda architecture</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+<rect width="900" height="410" fill="#ffffff"/>
+<text x="24" y="34" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="600" fill="#0f172a">terraform-aws-lambda</text>
+<text x="24" y="56" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#475569">Terraform module. Providers: aws</text>
+<rect x="24" y="80" width="260" height="300" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="38" y="104" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#0f172a">Inputs (35 variables)</text>
+<text x="38" y="126" font-family="Consolas,monospace" font-size="12" fill="#334155">function_name</text>
+<text x="38" y="144" font-family="Consolas,monospace" font-size="12" fill="#334155">description</text>
+<text x="38" y="162" font-family="Consolas,monospace" font-size="12" fill="#334155">runtime</text>
+<text x="38" y="180" font-family="Consolas,monospace" font-size="12" fill="#334155">handler</text>
+<text x="38" y="198" font-family="Consolas,monospace" font-size="12" fill="#334155">architectures</text>
+<text x="38" y="216" font-family="Consolas,monospace" font-size="12" fill="#334155">memory_size</text>
+<text x="38" y="234" font-family="Consolas,monospace" font-size="12" fill="#334155">timeout</text>
+<text x="38" y="252" font-family="Consolas,monospace" font-size="12" fill="#334155">reserved_concurrent_executions</text>
+<text x="38" y="270" font-family="Consolas,monospace" font-size="12" fill="#334155">source_path</text>
+<text x="38" y="288" font-family="Consolas,monospace" font-size="12" fill="#334155">s3_bucket</text>
+<text x="38" y="306" font-family="Consolas,monospace" font-size="12" fill="#334155">s3_key</text>
+<text x="38" y="324" font-family="Consolas,monospace" font-size="12" fill="#334155">s3_object_version</text>
+<text x="38" y="342" font-family="Consolas,monospace" font-size="12" fill="#334155">+ 23 more</text>
+<rect x="320" y="80" width="300" height="300" rx="8" fill="#f0fdf4" stroke="#86efac"/>
+<text x="334" y="104" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#0f172a">Resources (12)</text>
+<text x="334" y="126" font-family="Consolas,monospace" font-size="12" fill="#334155">aws_cloudwatch_log_group</text>
+<text x="334" y="144" font-family="Consolas,monospace" font-size="12" fill="#334155">aws_iam_role</text>
+<text x="334" y="162" font-family="Consolas,monospace" font-size="12" fill="#334155">aws_iam_role_policy</text>
+<text x="334" y="180" font-family="Consolas,monospace" font-size="12" fill="#334155">aws_iam_role_policy_attachment x2</text>
+<text x="334" y="198" font-family="Consolas,monospace" font-size="12" fill="#334155">aws_lambda_alias</text>
+<text x="334" y="216" font-family="Consolas,monospace" font-size="12" fill="#334155">aws_lambda_event_source_mapping</text>
+<text x="334" y="234" font-family="Consolas,monospace" font-size="12" fill="#334155">aws_lambda_function</text>
+<text x="334" y="252" font-family="Consolas,monospace" font-size="12" fill="#334155">aws_lambda_function_event_invoke_confi</text>
+<text x="334" y="270" font-family="Consolas,monospace" font-size="12" fill="#334155">aws_lambda_function_url</text>
+<text x="334" y="288" font-family="Consolas,monospace" font-size="12" fill="#334155">aws_lambda_permission</text>
+<text x="334" y="306" font-family="Consolas,monospace" font-size="12" fill="#334155">aws_lambda_provisioned_concurrency_con</text>
+<rect x="656" y="80" width="220" height="300" rx="8" fill="#fefce8" stroke="#fde047"/>
+<text x="670" y="104" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#0f172a">Outputs (10)</text>
+<text x="670" y="126" font-family="Consolas,monospace" font-size="12" fill="#334155">function_name</text>
+<text x="670" y="144" font-family="Consolas,monospace" font-size="12" fill="#334155">function_arn</text>
+<text x="670" y="162" font-family="Consolas,monospace" font-size="12" fill="#334155">invoke_arn</text>
+<text x="670" y="180" font-family="Consolas,monospace" font-size="12" fill="#334155">qualified_arn</text>
+<text x="670" y="198" font-family="Consolas,monospace" font-size="12" fill="#334155">function_url</text>
+<text x="670" y="216" font-family="Consolas,monospace" font-size="12" fill="#334155">alias_arn</text>
+<text x="670" y="234" font-family="Consolas,monospace" font-size="12" fill="#334155">role_arn</text>
+<text x="670" y="252" font-family="Consolas,monospace" font-size="12" fill="#334155">role_name</text>
+<text x="670" y="270" font-family="Consolas,monospace" font-size="12" fill="#334155">log_group_arn</text>
+<text x="670" y="288" font-family="Consolas,monospace" font-size="12" fill="#334155">log_group_name</text>
+<line x1="284" y1="230" x2="318" y2="230" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<line x1="620" y1="230" x2="654" y2="230" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+</svg>

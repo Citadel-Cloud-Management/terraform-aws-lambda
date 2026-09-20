@@ -302,3 +302,39 @@ arm64 functions are approximately 20% cheaper than x86_64 for duration-based pri
 ## License
 
 MIT License. See [LICENSE](LICENSE) for full details.
+
+<!-- project-structure -->
+## Project structure
+
+```text
+├── .github/
+├── docs/
+│   └── architecture.html
+├── examples/
+│   ├── advanced/
+│   ├── basic/
+│   └── complete/
+├── tests/
+│   ├── fixtures/
+│   ├── main.tf
+│   ├── outputs.tf
+│   └── providers.tf
+├── .editorconfig
+├── .gitattributes
+├── .pre-commit-config.yaml
+├── CHANGELOG.md
+├── CODEOWNERS
+├── CONTRIBUTING.md
+├── LICENSE
+├── README.md
+├── SECURITY.md
+├── main.tf
+├── outputs.tf
+├── variables.tf
+└── versions.tf
+```
+
+<!-- architecture -->
+## Architecture
+
+![Architecture diagram](docs/architecture.svg)
